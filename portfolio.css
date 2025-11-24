@@ -1,0 +1,157 @@
+@import url("https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,100..1000;1,9..40,100..1000&family=Edu+NSW+ACT+Cursive:wght@400..700&family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=Montserrat:ital,wght@0,100..900;1,100..900&display=swap");
+:root {
+  --bg-color: #eff7a7;
+  --ft-colorr: #921b1b;
+}
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Montserrat", sans-serif;
+  letter-spacing: 0.7px;
+}
+.portfolio {
+  width: 100;
+  height: auto;
+  background-color: rgb(239, 247, 167);
+  padding: 1rem 2rem;
+  display: flex;
+  flex-direction: column;
+  row-gap: 1rem;
+}
+.heading {
+  width: 100%;
+  height: auto;
+  background-color: rgb(146, 27, 27);
+  padding: 1rem 2rem;
+  display: flex;
+  flex-direction: column;
+  row-gap: 0.5rem;
+  border-radius: 1.5rem;
+  color: var(--bg-color);
+}
+.heading h1 {
+  color: var(--bg-color);
+  font-size: clamp(1.5rem, 0.5vw + 2rem, 2.5rem);
+}
+.heading p {
+  font-weight: 500;
+}
+.sub-heading {
+  width: 100%;
+  height: auto;
+  background-color: var(--ft-colorr);
+  color: var(--bg-color);
+  padding: 1rem 2rem;
+}
+.sub-heading p {
+  font-size: clamp(1.5rem 0.1vw + 1.5rem 1.7rem);
+  font-weight: 700;
+  word-spacing: 1rem;
+}
+.about-container {
+  width: 80%;
+  height: auto;
+  display: flex;
+  flex-direction: column;
+  row-gap: 0.5rem;
+  padding: 0.5rem 2rem;
+  line-height: 28px;
+  color: var(--ft-colorr);
+}
+.about-container h3 {
+  font-size: 1.7rem;
+}
+.about-container p {
+  font-weight: 600;
+  font-size: 1rem;
+}
+.projects-container {
+  width: 100%;
+  height: auto;
+  display: flex;
+  flex-direction: column;
+  row-gap: 0.7rem;
+  padding: 0.5rem 2rem;
+}
+.projects {
+  font-size: 1.7rem;
+  color: var(--ft-colorr);
+}
+.first-project {
+  width: 80%;
+  height: auto;
+  display: flex;
+  flex-direction: column;
+  row-gap: 0.5rem;
+  color: var(--ft-colorr);
+}
+.first-project h3 {
+  font-size: clamp(1rem 0.2vw + 1.2rem 1.6rem);
+}
+.first-project p {
+  font-size: 1rem;
+  line-height: 28px;
+  font-weight: 600;
+}
+.contact {
+  width: 80%;
+  height: auto;
+  display: flex;
+  flex-direction: column;
+  row-gap: 0.1rem;
+  padding: 0rem 2rem;
+}
+input {
+  padding: 1rem 1rem;
+  border-radius: 1rem;
+  background-color: rgba(192, 147, 147, 0.7);
+}
+input:focus {
+  border-color: rgb(146, 27, 27);
+  box-shadow: 5px 5px 10px rgb(146, 27, 27);
+}
+button {
+  width: fit-content;
+  height: auto;
+  padding: 1rem 1rem;
+  border-radius: 1rem;
+  background-color: #921b1b;
+  color: #eff7a7;
+  cursor: pointer;
+}
+button:hover {
+  background-color: #bb5959;
+}
+
+@media screen and (max-width: 1024px) {
+  .portfolio {
+    width: 100;
+    height: auto;
+    background-color: rgb(75, 2, 82);
+    padding: 1rem 2rem;
+    display: flex;
+    flex-direction: column;
+    row-gap: 1rem;
+  }
+  .heading {
+    width: 100%;
+    height: auto;
+    background-color: rgb(170, 19, 137);
+    padding: 1rem 2rem;
+    display: flex;
+    flex-direction: column;
+    row-gap: 0.5rem;
+    border-radius: 1.5rem;
+    color: var(--bg-color);
+  }
+  button {
+    width: fit-content;
+    height: auto;
+    padding: 1rem 1rem;
+    border-radius: 1rem;
+    background-color: #e019c6;
+    color: #eff7a7;
+    cursor: pointer;
+  }
+}
